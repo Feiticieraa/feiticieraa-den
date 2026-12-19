@@ -1317,6 +1317,267 @@ input[type="submit"]:hover {
 
 }
 
+/* =====================================================
+   ROYAL ESTATE — COMPACT COMMISSIONS
+===================================================== */
+
+.royal-commission {
+  width: 100%;
+  max-width: 620px;
+  box-sizing: border-box;
+
+  margin: 16px auto;
+  padding: 14px;
+
+  color: #44343d;
+  background: #eee3d9;
+
+  border: 1px solid #b985a0;
+  border-radius: 7px;
+
+  box-shadow: 0 4px 12px rgba(36,21,29,.16);
+
+  text-align: center;
+  font-size: 12px;
+}
+
+.royal-commission-heading {
+  padding: 11px;
+
+  color: #e9cda7;
+  background: #392630;
+
+  border-bottom: 2px solid #bd9560;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+
+.royal-commission > p {
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+/* Spoiler trigger */
+
+.royal-spoiler {
+  margin-top: 12px;
+  text-align: left;
+}
+
+.royal-spoiler summary {
+  display: block;
+  padding: 12px;
+
+  color: #f8f0e8;
+  background: #593744;
+
+  border: 1px solid #bd9560;
+  border-radius: 5px;
+
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.royal-spoiler summary::-webkit-details-marker {
+  display: none;
+}
+
+.royal-spoiler summary:after {
+  content: " ＋";
+  color: #e9cda7;
+}
+
+.royal-spoiler[open] summary:after {
+  content: " −";
+}
+
+/* Expanded content */
+
+.royal-spoiler-content {
+  padding: 14px;
+
+  background: #f8f0e8;
+
+  border: 1px solid #c69aaa;
+  border-top: 0;
+
+  border-radius: 0 0 5px 5px;
+
+  line-height: 1.7;
+}
+
+.royal-spoiler-content h3 {
+  margin: 17px 0 8px;
+  padding-bottom: 5px;
+
+  color: #593744 !important;
+
+  border-bottom: 1px solid #c69aaa;
+
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 1px;
+}
+
+.royal-spoiler-content a {
+  display: block;
+  padding: 10px;
+
+  color: #f8f0e8 !important;
+  background: #593744;
+
+  text-align: center;
+  border-radius: 4px;
+}
+
+.royal-commission-slots p {
+  padding: 8px;
+  margin: 6px 0;
+
+  background: #ead8dc;
+  border-left: 3px solid #806174;
+}
+
+.royal-commission-slots b {
+  float: right;
+  color: #637b55;
+}
+
+
+/* =====================================================
+   ROYAL ESTATE — MATCHING SCROLLBOXES
+===================================================== */
+
+/* Keep the dashboard table aligned */
+
+.royal-layout {
+  width: 100% !important;
+  table-layout: fixed !important;
+  border-spacing: 9px !important;
+}
+
+/* Both columns in each row match */
+
+.royal-layout tr {
+  vertical-align: top !important;
+}
+
+.royal-layout td {
+  width: 50% !important;
+  vertical-align: top !important;
+  padding: 0 !important;
+}
+
+/* First row: Wishlist + Archives */
+
+.royal-layout tr:first-child .royal-box {
+  height: 440px !important;
+}
+
+/* Second row: Links + Extras */
+
+.royal-layout tr:nth-child(2) .royal-box {
+  height: 320px !important;
+}
+
+/* Make each card a fixed-height flex container */
+
+.royal-layout .royal-box {
+  display: flex !important;
+  flex-direction: column !important;
+
+  width: 100% !important;
+  min-height: 0 !important;
+
+  margin: 0 !important;
+
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* Keep headings visible */
+
+.royal-layout .royal-box-heading {
+  flex: 0 0 auto !important;
+}
+
+/* Scroll only the contents */
+
+.royal-layout .royal-box-content {
+  flex: 1 1 auto !important;
+
+  min-height: 0 !important;
+  height: auto !important;
+
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+
+  scrollbar-width: thin;
+  scrollbar-color: #806174 #ead8dc;
+
+  overscroll-behavior: contain;
+}
+
+/* Webkit scrollbars */
+
+.royal-layout .royal-box-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.royal-layout .royal-box-content::-webkit-scrollbar-track {
+  background: #ead8dc;
+}
+
+.royal-layout .royal-box-content::-webkit-scrollbar-thumb {
+  background: #806174;
+  border-radius: 10px;
+}
+
+
+/* =====================================================
+   MOBILE ADJUSTMENTS
+===================================================== */
+
+@media screen and (max-width: 600px) {
+
+  .royal-commission {
+    padding: 9px;
+  }
+
+  .royal-commission-heading {
+    font-size: 17px;
+  }
+
+  .royal-layout {
+    border-spacing: 7px !important;
+  }
+
+  .royal-layout tr:first-child .royal-box {
+    height: 390px !important;
+  }
+
+  .royal-layout tr:nth-child(2) .royal-box {
+    height: 285px !important;
+  }
+
+  .royal-layout .royal-box-content {
+    padding: 9px !important;
+  }
+
+  .royal-layout .royal-box-heading {
+    font-size: 13px !important;
+    padding: 10px 3px !important;
+  }
+
+}
+
 
 /* =====================================================
    END OF FEITICIERAA ROYAL ESTATE
