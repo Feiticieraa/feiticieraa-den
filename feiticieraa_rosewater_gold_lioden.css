@@ -1,4 +1,4 @@
-
+9
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap');
 
 /* ==========================================
@@ -983,4 +983,72 @@ input[type="submit"]:hover {
 
 .royal-icon:after {
   display: none !important;
+}
+
+
+/* =====================================
+   ROYAL ESTATE — MULTI-COLUMN LAYOUT
+===================================== */
+
+.royal-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  margin: 20px auto !important;
+}
+
+.royal-grid .royal-box {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Compact cards */
+.royal-grid .royal-box-content {
+  padding: 14px !important;
+}
+
+.royal-grid .royal-box-heading {
+  font-size: 19px !important;
+  padding: 12px 6px !important;
+  letter-spacing: 1px !important;
+}
+
+/* Commission panel stays full width */
+.royal-featured {
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Mobile two-column layout */
+@media screen and (max-width: 600px) {
+  .royal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+  }
+
+  .royal-grid .royal-box-content {
+    padding: 9px !important;
+    font-size: 11px !important;
+  }
+
+  .royal-grid .royal-box-heading {
+    font-size: 15px !important;
+    letter-spacing: 0 !important;
+  }
+
+  .royal-grid .royal-list li {
+    padding: 8px 6px 8px 23px !important;
+    font-size: 10px !important;
+  }
+}
+
+/* Very narrow screens */
+@media screen and (max-width: 340px) {
+  .royal-grid {
+    grid-template-columns: 1fr !important;
+  }
 }
