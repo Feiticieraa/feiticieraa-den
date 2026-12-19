@@ -977,3 +977,10 @@ input[type="submit"]:hover {
     animation: none !important;
   }
 }
+.royal-icon {
+  cursor: pointer;
+}
+
+.royal-icon:after {
+  display: none !important;
+}
