@@ -1,22 +1,29 @@
-/* FEITICIERAA — ROSEWATER & ANTIQUE GOLD
-   Lioden territory stylesheet
-   Palette: plum / dusty mauve / rosewater / parchment / antique gold
-*/
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap');
 
+/* ==========================================
+   FEITICIERAA — THE ROYAL ESTATE
+   Rosewater • Gothic Plum • Antique Gold
+========================================== */
+
 :root {
-  --plum: #392630;
+  --plum: #24151d;
+  --deep-plum: #392630;
   --wine: #593744;
   --mauve: #806174;
   --rose: #c69aaa;
   --blush: #ead8dc;
   --parchment: #f8f0e8;
   --gold: #bd9560;
+  --light-gold: #e9cda7;
   --ink: #44343d;
+  --shadow: rgba(36,21,29,.24);
 }
 
-/* Overall page */
+/* ==========================================
+   GENERAL LIODEN PAGE
+========================================== */
+
 body {
   background-color: #d9c4cc !important;
   background-image:
@@ -28,395 +35,945 @@ body {
   font-family: 'Nunito', sans-serif !important;
 }
 
-/* Top account bar and navigation */
+/* Main content */
+.main,
+.col-md-9,
+.col-md-3 {
+  background-color: transparent !important;
+}
+
+.main {
+  background: rgba(248,240,232,.78) !important;
+  border-left: 1px solid rgba(189,149,96,.55) !important;
+  border-right: 1px solid rgba(189,149,96,.55) !important;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5,
+.h1, .h2, .h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  color: var(--wine) !important;
+}
+
+a, a:visited {
+  color: #80566c !important;
+  transition: color .25s ease !important;
+}
+
+a:hover {
+  color: #a77b45 !important;
+  text-decoration: none !important;
+}
+
+/* ==========================================
+   TOP NAVIGATION
+========================================== */
+
 .topbar {
-  background: linear-gradient(110deg, #392630, #634456) !important;
-  color: #f8f0e8 !important;
+  background: linear-gradient(110deg, var(--plum), var(--wine)) !important;
+  color: var(--parchment) !important;
   border-bottom: 2px solid var(--gold) !important;
 }
-.topbar a, .topbar a:visited {
-  color: #f8f0e8 !important;
-}
-.topbar a:hover { color: #e9cda7 !important; }
 
-.navbar, .navbar-default {
-  background: rgba(89,55,68,.97) !important;
+.topbar a,
+.topbar a:visited {
+  color: var(--parchment) !important;
+}
+
+.topbar a:hover {
+  color: var(--light-gold) !important;
+}
+
+.navbar,
+.navbar-default {
+  background: rgba(57,38,48,.98) !important;
   border: 0 !important;
   border-bottom: 2px solid var(--gold) !important;
 }
+
 .navbar-default .navbar-nav > li > a,
 .navbar .navbar-nav > li > a {
-  color: #f8f0e8 !important;
+  color: var(--parchment) !important;
   font-family: 'Cormorant Garamond', serif !important;
   font-size: 17px !important;
+  transition: all .25s ease !important;
 }
+
 .navbar-default .navbar-nav > li > a:hover,
 .navbar .navbar-nav > li > a:hover {
   background: rgba(255,255,255,.09) !important;
-  color: #e9cda7 !important;
+  color: var(--light-gold) !important;
 }
 
-/* Main typography and links */
-h1, h2, h3, h4, h5, .h1, .h2, .h3 {
-  color: var(--wine) !important;
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
-}
-a, a:visited { color: #80566c !important; }
-a:hover { color: #a77b45 !important; text-decoration: none !important; }
+/* ==========================================
+   NATIVE PANELS
+========================================== */
 
-/* Panels, tables and profile content */
 .panel {
-  background: rgba(248,240,232,.90) !important;
-  border: 1px solid rgba(189,149,96,.75) !important;
+  background: rgba(248,240,232,.94) !important;
+  border: 1px solid var(--gold) !important;
   border-radius: 12px !important;
-  box-shadow: 0 4px 16px rgba(57,38,48,.10) !important;
+  box-shadow: 0 4px 16px var(--shadow) !important;
+  overflow: hidden;
 }
+
 .panel-heading {
-  background: linear-gradient(110deg, #593744, #806174) !important;
-  color: #f8f0e8 !important;
+  background: linear-gradient(110deg,var(--wine),var(--mauve)) !important;
+  color: var(--parchment) !important;
   border-color: var(--gold) !important;
-  border-radius: 10px 10px 0 0 !important;
 }
-.panel-heading a, .panel-heading a:visited { color: #f8f0e8 !important; }
-.table, .table-striped, .table-bordered {
-  background: rgba(248,240,232,.82) !important;
+
+.panel-heading h1,
+.panel-heading h2,
+.panel-heading h3,
+.panel-heading a {
+  color: var(--parchment) !important;
+}
+
+/* Tables */
+.table,
+.table-striped,
+.table-bordered,
+.inner-table {
+  background: rgba(248,240,232,.92) !important;
   color: var(--ink) !important;
+  border-color: rgba(189,149,96,.55) !important;
 }
+
 .table > thead > tr > th,
-.table > tbody > tr > th {
-  background: rgba(89,55,68,.94) !important;
-  color: #f8f0e8 !important;
+.table > tbody > tr > th,
+.table .top {
+  background: var(--wine) !important;
+  color: var(--parchment) !important;
   border-color: var(--gold) !important;
 }
-.table > tbody > tr > td {
-  border-color: rgba(189,149,96,.42) !important;
+
+.table .bottom {
+  background: var(--mauve) !important;
+  color: var(--parchment) !important;
 }
+
+.table > tbody > tr > td,
+.table > tbody > tr > th {
+  border-color: rgba(189,149,96,.4) !important;
+}
+
 .table-striped > tbody > tr:nth-of-type(odd) {
   background: rgba(234,216,220,.55) !important;
 }
-.breadcrumb {
-  background: rgba(248,240,232,.78) !important;
-  border: 1px solid rgba(189,149,96,.6) !important;
-  border-radius: 8px !important;
+
+.inner-table .right,
+tr.right,
+td.right {
+  background: rgba(234,216,220,.65) !important;
+  color: var(--ink) !important;
 }
-input, textarea, select {
+
+.inner-table .left {
+  background: var(--parchment) !important;
+  color: var(--ink) !important;
+}
+
+/* Breadcrumbs */
+.breadcrumb {
+  background: rgba(248,240,232,.88) !important;
+  border: 1px solid var(--gold) !important;
+  border-radius: 8px !important;
+  color: var(--wine) !important;
+}
+
+/* Form fields */
+input,
+textarea,
+select {
   background: #fffaf5 !important;
   color: var(--ink) !important;
   border: 1px solid var(--gold) !important;
   border-radius: 6px !important;
 }
 
-/* Territory description custom blocks */
-.den-wrap {
-  max-width: 780px;
-  margin: 20px auto;
-  padding: 16px;
-  color: var(--ink);
-  font-family: 'Nunito', sans-serif;
-  background:
-    radial-gradient(ellipse at 10% 10%, rgba(255,245,239,.62), transparent 48%),
-    radial-gradient(ellipse at 90% 45%, rgba(143,104,125,.18), transparent 52%),
-    rgba(217,192,201,.62);
-  border: 1px solid rgba(189,149,96,.8);
-  border-radius: 18px;
-}
-.den-banner {
-  padding: 30px 16px;
-  text-align: center;
-  color: var(--parchment);
-  background: linear-gradient(135deg, #392630, #593744 58%, #806174);
-  border: 2px solid var(--gold);
-  border-radius: 14px;
-  box-shadow: 0 5px 18px rgba(57,38,48,.18);
-}
-.den-banner h1 {
-  color: #fff3eb !important;
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
-  font-size: 32px;
-  letter-spacing: 4px;
-  margin: 10px 0;
-}
-.den-kicker {
-  color: #e9cda7;
-  font-size: 11px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-}
-.den-card {
-  background: rgba(255,247,240,.82);
-  border: 1px solid rgba(189,149,96,.8);
-  border-radius: 13px;
-  padding: 20px;
-  margin: 18px 0;
-  box-shadow: 0 5px 16px rgba(57,38,48,.09);
-}
-.den-heading {
-  color: var(--wine) !important;
-  text-align: center;
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
-  font-size: 23px;
-  letter-spacing: 3px;
-}
-.den-note {
-  text-align: center;
-  color: #76596a;
-  line-height: 1.8;
-  font-style: italic;
-}
-.den-queen {
-  display: block;
-  width: 90%;
-  max-width: 450px;
-  height: auto;
-  margin: 18px auto;
-  padding: 6px;
-  background: rgba(255,255,255,.65);
-  border: 1px solid var(--gold);
-  border-radius: 12px;
-  box-shadow: 0 6px 20px rgba(57,38,48,.16);
-}
-.den-break {
-  height: 32px;
-  margin: 14px auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #a77b60;
-  letter-spacing: 7px;
-  background: linear-gradient(90deg, transparent, #bd9560, transparent) center / 90% 1px no-repeat;
-}
-.den-break span {
-  background: rgba(248,240,232,.9);
-  padding: 0 14px;
-}
-.den-button {
-  display: inline-block;
-  padding: 12px 18px;
-  margin: 10px;
-  color: #fff3eb !important;
-  background: linear-gradient(120deg, #593744, #806174);
-  border: 1px solid var(--gold);
-  border-radius: 8px;
-  text-decoration: none !important;
-  letter-spacing: 1px;
-}
-.den-button:hover {
-  background: var(--plum);
-  color: #e9cda7 !important;
-}
-.den-wishlist {
-  list-style: none;
-  padding: 0;
-}
-.den-wishlist li {
-  margin: 8px 0;
-  padding: 10px 12px;
-  color: #674655;
-  background: rgba(234,216,220,.65);
-  border-left: 3px solid var(--gold);
-  border-radius: 5px;
-}
-.den-footer {
-  text-align: center;
-  color: #76566a;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 13px;
-  letter-spacing: 3px;
-  padding: 18px;
-}
-
-/* Smaller screens */
-@media screen and (max-width: 600px) {
-  .den-wrap { padding: 8px; margin: 8px auto; }
-  .den-card { padding: 14px; }
-  .den-banner h1 { font-size: 24px; }
-  .den-queen { width: 100%; }
-}
-
-/* =====================================
-   FEITICIERAA — NATIVE LIODEN DEN THEME
-   Rosewater, plum & antique gold
-===================================== */
-
-/* Main page background */
-body {
-  background: #e8dce0 !important;
-  color: #44343d !important;
-}
-
-/* Main content wrapper */
-.main {
-  background: rgba(248,240,232,.82) !important;
-  border-left: 1px solid #bd9560 !important;
-  border-right: 1px solid #bd9560 !important;
-}
-
-/* Top account bar */
-.topbar {
-  background: #392630 !important;
-  color: #f8f0e8 !important;
-  border-bottom: 2px solid #bd9560 !important;
-}
-
-.topbar a {
-  color: #f8f0e8 !important;
-}
-
-/* Navigation bar */
-.navbar,
-.navbar-default {
-  background: #593744 !important;
-  border: none !important;
-  border-bottom: 2px solid #bd9560 !important;
-}
-
-.navbar-default .navbar-nav > li > a {
-  color: #f8f0e8 !important;
-}
-
-.navbar-default .navbar-nav > li > a:hover {
-  background: #806174 !important;
-  color: #f3d9c8 !important;
-}
-
-/* Main headings */
-h1, h2, h3, h4, .h1, .h2, .h3 {
-  color: #694454 !important;
-}
-
-/* Breadcrumb navigation */
-.breadcrumb {
-  background: rgba(234,216,220,.8) !important;
-  color: #593744 !important;
-  border: 1px solid #bd9560 !important;
-  border-radius: 8px !important;
-}
-
-/* Sidebar and information panels */
-.panel {
-  background: rgba(248,240,232,.92) !important;
-  border: 1px solid #bd9560 !important;
-  border-radius: 9px !important;
-  box-shadow: 0 3px 10px rgba(57,38,48,.08) !important;
-}
-
-.panel-heading,
-h3 {
-  color: #f8f0e8 !important;
-}
-
-.panel-heading {
-  background: linear-gradient(110deg,#593744,#806174) !important;
-  border-color: #bd9560 !important;
-}
-
-/* Den information tables */
-.table {
-  background: rgba(248,240,232,.9) !important;
-  color: #44343d !important;
-  border-color: #bd9560 !important;
-}
-
-.table .top,
-.table > thead > tr > th {
-  background: #593744 !important;
-  color: #f8f0e8 !important;
-  border-color: #bd9560 !important;
-}
-
-.table .bottom {
-  background: #806174 !important;
-  color: #f8f0e8 !important;
-}
-
-tr.right,
-td.right {
-  background: rgba(234,216,220,.65) !important;
-  color: #44343d !important;
-}
-
-.inner-table {
-  background: rgba(248,240,232,.9) !important;
-  color: #44343d !important;
-}
-
-.inner-table .right {
-  background: #ead8dc !important;
-  color: #593744 !important;
-}
-
-.inner-table .left {
-  background: #f8f0e8 !important;
-  color: #44343d !important;
-}
-
-/* Links */
-a, a:visited {
-  color: #80566c !important;
-}
-
-a:hover {
-  color: #a77b45 !important;
-}
-
-/* Buttons */
 .btn,
 button,
 input[type="submit"] {
-  background: #593744 !important;
-  color: #f8f0e8 !important;
-  border: 1px solid #bd9560 !important;
-  border-radius: 6px !important;
+  background: linear-gradient(120deg,var(--wine),var(--mauve)) !important;
+  color: var(--parchment) !important;
+  border: 1px solid var(--gold) !important;
+  border-radius: 7px !important;
+  transition: all .25s ease !important;
 }
 
 .btn:hover,
-button:hover {
-  background: #806174 !important;
+button:hover,
+input[type="submit"]:hover {
+  background: var(--plum) !important;
+  color: var(--light-gold) !important;
 }
 
-/* Comment boxes and form fields */
-input,
-textarea,
-select {
-  background: #fffaf5 !important;
-  color: #44343d !important;
-  border: 1px solid #bd9560 !important;
-  border-radius: 5px !important;
+/* ==========================================
+   ROYAL ESTATE WRAPPER
+========================================== */
+
+.royal-estate {
+  width: 100%;
+  max-width: 850px;
+  margin: 22px auto;
+  padding: 18px;
+  box-sizing: border-box;
+  color: var(--ink);
+  font-family: 'Nunito', sans-serif;
+
+  background:
+    linear-gradient(rgba(36,21,29,.32),rgba(36,21,29,.32)),
+    url("https://i.pinimg.com/736x/60/f3/37/60f337b0140bec36c34fc1924c859635.jpg")
+    center center / cover fixed;
+
+  border: 3px double var(--gold);
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(36,21,29,.22);
 }
 
-/* Subtle alternating table rows */
-.table-striped > tbody > tr:nth-of-type(odd) {
-  background: rgba(234,216,220,.55) !important;
+/* ==========================================
+   ROYAL BANNER
+========================================== */
+
+.royal-banner {
+  position: relative;
+  text-align: center;
+  padding: 38px 18px;
+  color: var(--parchment);
+  background:
+    linear-gradient(135deg,#24151d,#593744 55%,#806174);
+  border: 3px double var(--gold);
+  outline: 1px solid rgba(233,205,167,.4);
+  outline-offset: 5px;
+  border-radius: 12px;
+  box-shadow: 0 7px 20px var(--shadow);
+  overflow: hidden;
 }
 
-/* Keep the den content transparent to its surroundings */
-.col-md-9 {
-  background: transparent !important;
+.royal-banner:before,
+.royal-banner:after {
+  content: "❧";
+  position: absolute;
+  color: var(--gold);
+  font-size: 42px;
+  opacity: .65;
+  top: 12px;
 }
 
-
-
-/* ===== GOTHIC DAMASK BACKGROUND FIX ===== */
-
-.den-wrap {
-    background:
-        linear-gradient(
-            rgba(45, 25, 38, 0.30),
-            rgba(45, 25, 38, 0.30)
-        ),
-        url("https://i.pinimg.com/736x/60/f3/37/60f337b0140bec36c34fc1924c859635.jpg")
-        center center / cover repeat !important;
-
-    background-color: #392630 !important;
-    border: 1px solid #bd9560 !important;
+.royal-banner:before {
+  left: 14px;
 }
 
-/* Preserve the parchment cards */
-.den-wrap .den-card {
-    background: rgba(248, 240, 232, 0.94) !important;
+.royal-banner:after {
+  right: 14px;
+  transform: scaleX(-1);
 }
 
-/* Preserve the plum and gold aesthetic */
-.den-wrap .den-heading {
-    color: #593744 !important;
+.royal-eyebrow {
+  color: var(--light-gold);
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+.royal-crown {
+  color: var(--gold);
+  font-size: 42px;
+  margin: 8px 0;
+}
+
+.royal-banner h1 {
+  color: #fff3eb !important;
+  font-size: clamp(25px,5vw,39px);
+  letter-spacing: 5px;
+  margin: 5px 0 10px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,.3);
+}
+
+.royal-subtitle {
+  color: var(--blush);
+  font-family: 'Cormorant Garamond',serif;
+  font-style: italic;
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+
+.royal-rule {
+  color: var(--light-gold);
+  margin: 16px 0;
+  letter-spacing: 3px;
+}
+
+.royal-motto {
+  color: var(--parchment);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* ==========================================
+   QUEEN'S PORTRAIT
+========================================== */
+
+.royal-portrait-section {
+  text-align: center;
+  padding: 28px 10px 18px;
+}
+
+.royal-section-label {
+  color: var(--light-gold);
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 23px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+  text-shadow: 1px 2px 4px var(--plum);
+}
+
+.royal-portrait-frame {
+  position: relative;
+  max-width: 510px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 13px;
+  box-sizing: border-box;
+
+  background: linear-gradient(135deg,#e9cda7,#9d7449,#e9cda7,#765331);
+  border: 4px double #f0d7a8;
+  border-radius: 8px;
+
+  box-shadow:
+    0 0 0 5px var(--plum),
+    0 0 0 7px var(--gold),
+    0 10px 25px rgba(0,0,0,.4);
+
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.royal-portrait-frame:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 0 0 5px var(--plum),
+    0 0 0 8px var(--light-gold),
+    0 14px 32px rgba(0,0,0,.45);
+}
+
+.royal-portrait-inner {
+  padding: 7px;
+  background: var(--parchment);
+  border: 1px solid var(--wine);
+}
+
+.royal-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  object-fit: contain;
+  border: 1px solid var(--gold);
+}
+
+.portrait-corner {
+  position: absolute;
+  color: var(--plum);
+  font-size: 26px;
+  line-height: 1;
+  text-shadow: 0 1px 2px rgba(255,255,255,.5);
+}
+
+.corner-tl { top: 1px; left: 2px; }
+.corner-tr { top: 1px; right: 2px; transform: scaleX(-1); }
+.corner-bl { bottom: 1px; left: 2px; transform: scaleY(-1); }
+.corner-br { bottom: 1px; right: 2px; transform: scale(-1); }
+
+.royal-caption {
+  color: var(--parchment);
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 17px;
+  font-style: italic;
+  text-shadow: 1px 2px 3px var(--plum);
+  margin-top: 22px;
+}
+
+/* ==========================================
+   HOVERABLE ROYAL ICONS
+========================================== */
+
+.royal-hotspots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin: 24px auto 5px;
+}
+
+.royal-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  box-sizing: border-box;
+
+  color: var(--light-gold) !important;
+  background: linear-gradient(145deg,var(--wine),var(--plum));
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+
+  font-size: 19px;
+  text-decoration: none !important;
+  box-shadow: 0 3px 9px rgba(0,0,0,.3);
+  transition: all .3s ease;
+}
+
+.royal-icon:hover {
+  color: #fff4df !important;
+  background: var(--mauve);
+  border-color: var(--light-gold);
+  transform: translateY(-5px) rotate(8deg);
+  box-shadow: 0 5px 16px rgba(0,0,0,.4);
+}
+
+/* Tooltip */
+.royal-icon:after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: 52px;
+  left: 50%;
+  transform: translateX(-50%) translateY(5px);
+
+  padding: 6px 10px;
+  width: max-content;
+  max-width: 145px;
+
+  color: var(--parchment);
+  background: var(--plum);
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+
+  font-family: 'Nunito',sans-serif;
+  font-size: 10px;
+  letter-spacing: .5px;
+  white-space: normal;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: all .25s ease;
+  z-index: 20;
+}
+
+.royal-icon:hover:after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ==========================================
+   DECORATIVE DIVIDERS
+========================================== */
+
+.royal-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  margin: 12px auto;
+  color: var(--light-gold);
+  letter-spacing: 5px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--gold),
+    transparent
+  ) center / 95% 1px no-repeat;
+}
+
+.royal-divider span {
+  padding: 5px 16px;
+  background: var(--wine);
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+/* ==========================================
+   GENERAL INFORMATION BOXES
+========================================== */
+
+.royal-box {
+  position: relative;
+  margin: 23px 0;
+  padding: 5px;
+  background: linear-gradient(135deg,#e9cda7,#a47b50,#e9cda7);
+  border: 1px solid var(--gold);
+  border-radius: 11px;
+  box-shadow: 0 6px 17px rgba(0,0,0,.23);
+  scroll-margin-top: 20px;
+}
+
+.royal-box:before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(89,55,68,.55);
+  border-radius: 7px;
+  pointer-events: none;
+}
+
+.royal-box-heading {
+  position: relative;
+  z-index: 1;
+  padding: 16px 12px;
+  text-align: center;
+
+  color: var(--light-gold);
+  background: linear-gradient(110deg,var(--plum),var(--wine),var(--mauve));
+
+  border-radius: 6px 6px 0 0;
+  border-bottom: 2px solid var(--gold);
+
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.royal-box-content {
+  position: relative;
+  z-index: 1;
+  padding: 23px;
+  background:
+    radial-gradient(ellipse at top left,rgba(255,255,255,.7),transparent 50%),
+    var(--parchment);
+  border-radius: 0 0 6px 6px;
+  color: var(--ink);
+  line-height: 1.8;
+  text-align: center;
+}
+
+.royal-box-content p {
+  margin: 10px 0 15px;
+}
+
+.royal-intro {
+  color: var(--wine);
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 19px;
+  font-style: italic;
+}
+
+.royal-signature {
+  color: var(--mauve);
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 19px;
+  margin-top: 20px;
+}
+
+.royal-featured {
+  box-shadow: 0 8px 24px rgba(36,21,29,.32);
+}
+
+.royal-featured .royal-box-heading {
+  font-size: 24px;
+}
+
+/* ==========================================
+   COMMISSION PANEL
+========================================== */
+
+.royal-announcement {
+  margin: 0 auto 20px;
+  padding: 13px;
+  color: var(--parchment);
+  background: var(--wine);
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.royal-highlight {
+  margin: 18px 0;
+  padding: 13px;
+  color: var(--wine);
+  background: var(--blush);
+  border: 1px dashed var(--gold);
+  border-radius: 6px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.royal-subheading {
+  margin: 25px 0 14px;
+  padding: 10px;
+  color: var(--parchment);
+  background: linear-gradient(100deg,var(--wine),var(--mauve));
+  border-bottom: 2px solid var(--gold);
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+
+.royal-payment-list {
+  max-width: 460px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.royal-payment-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 7px 0;
+  padding: 11px 14px;
+  background: var(--blush);
+  border: 1px solid rgba(189,149,96,.65);
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+}
+
+.royal-payment-list b {
+  color: var(--wine);
+}
+
+.royal-payment-list span {
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.royal-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+  text-align: left;
+}
+
+.royal-list li {
+  position: relative;
+  margin: 9px 0;
+  padding: 11px 13px 11px 35px;
+  color: #674655;
+  background: rgba(234,216,220,.7);
+  border: 1px solid rgba(189,149,96,.5);
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+  transition: all .25s ease;
+}
+
+.royal-list li:before {
+  content: "❀";
+  position: absolute;
+  left: 12px;
+  color: var(--gold);
+}
+
+.royal-list li:hover {
+  background: #ead8dc;
+  transform: translateX(3px);
+}
+
+.royal-button {
+  display: inline-block;
+  margin: 18px auto;
+  padding: 13px 22px;
+
+  color: var(--parchment) !important;
+  background: linear-gradient(120deg,var(--plum),var(--mauve));
+
+  border: 2px double var(--gold);
+  border-radius: 5px;
+
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none !important;
+
+  box-shadow: 0 4px 10px var(--shadow);
+  transition: all .25s ease;
+}
+
+.royal-button:hover {
+  color: #fff4df !important;
+  background: var(--wine);
+  transform: translateY(-3px);
+  box-shadow: 0 7px 14px var(--shadow);
+}
+
+/* Commission slots */
+.royal-slots {
+  max-width: 490px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.royal-slots div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 9px 0;
+  padding: 12px;
+  background: rgba(234,216,220,.72);
+  border: 1px solid rgba(189,149,96,.7);
+  border-radius: 5px;
+  transition: all .25s ease;
+}
+
+.royal-slots div:hover {
+  transform: translateX(4px);
+  background: var(--blush);
+}
+
+.royal-slots span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  color: var(--light-gold);
+  background: var(--wine);
+  border-radius: 50%;
+  font-family: 'Cormorant Garamond',serif;
+}
+
+.royal-slots b {
+  flex: 1;
+  color: var(--wine);
+}
+
+.royal-slots em {
+  color: #637b55;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.royal-thankyou {
+  margin-top: 25px !important;
+  padding: 15px;
+  color: var(--wine);
+  background: rgba(234,216,220,.65);
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+  font-style: italic;
+}
+
+/* ==========================================
+   WISHLIST
+========================================== */
+
+.royal-wishlist li {
+  background: rgba(234,216,220,.7);
+}
+
+.royal-wishlist li:hover {
+  background: var(--blush);
+}
+
+/* ==========================================
+   ARCHIVE CARDS
+========================================== */
+
+.royal-mini-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 12px 0;
+  padding: 14px;
+  text-align: left;
+  background: rgba(234,216,220,.65);
+  border: 1px solid rgba(189,149,96,.65);
+  border-radius: 6px;
+  transition: all .3s ease;
+}
+
+.royal-mini-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px var(--shadow);
+  background: var(--blush);
+}
+
+.royal-mini-card > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  height: 42px;
+  color: var(--light-gold);
+  background: var(--wine);
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  font-size: 19px;
+}
+
+.royal-mini-card div {
+  display: flex;
+  flex-direction: column;
+}
+
+.royal-mini-card b {
+  color: var(--wine);
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 17px;
+}
+
+.royal-mini-card small {
+  color: #76596a;
+  font-size: 11px;
+}
+
+/* ==========================================
+   LINKS
+========================================== */
+
+.royal-link-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.royal-link-list a {
+  display: block;
+  padding: 12px;
+  color: var(--wine) !important;
+  background: rgba(234,216,220,.65);
+  border: 1px solid rgba(189,149,96,.65);
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+  text-align: left;
+  text-decoration: none !important;
+  transition: all .25s ease;
+}
+
+.royal-link-list a:hover {
+  color: var(--plum) !important;
+  background: var(--blush);
+  padding-left: 20px;
+  border-color: var(--gold);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.royal-footer {
+  margin-top: 25px;
+  padding: 28px 15px;
+  text-align: center;
+  color: var(--parchment);
+  background: linear-gradient(135deg,var(--plum),var(--wine),var(--mauve));
+  border: 3px double var(--gold);
+  border-radius: 10px;
+  box-shadow: 0 5px 17px var(--shadow);
+}
+
+.royal-footer h2 {
+  color: var(--light-gold) !important;
+  font-size: 23px;
+  letter-spacing: 3px;
+}
+
+.royal-footer p {
+  color: var(--parchment);
+  letter-spacing: 3px;
+}
+
+.royal-footer i {
+  color: var(--blush);
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 15px;
+}
+
+.royal-footer-ornament {
+  color: var(--light-gold);
+  font-size: 25px;
+  margin: 8px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+  .royal-estate {
+    margin: 8px auto;
+    padding: 9px;
+    border-radius: 10px;
+  }
+
+  .royal-banner {
+    padding: 27px 10px;
+  }
+
+  .royal-banner h1 {
+    font-size: 25px;
+    letter-spacing: 2px;
+  }
+
+  .royal-eyebrow {
+    letter-spacing: 2px;
+  }
+
+  .royal-subtitle {
+    font-size: 16px;
+  }
+
+  .royal-portrait-frame {
+    width: 88%;
+    padding: 9px;
+  }
+
+  .royal-hotspots {
+    gap: 9px;
+  }
+
+  .royal-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+
+  .royal-box {
+    margin: 17px 0;
+  }
+
+  .royal-box-heading {
+    font-size: 19px;
+    letter-spacing: 1px;
+    padding: 13px 7px;
+  }
+
+  .royal-box-content {
+    padding: 14px;
+    font-size: 13px;
+  }
+
+  .royal-payment-list div {
+    flex-wrap: wrap;
+  }
+
+  .royal-payment-list span {
+    text-align: left;
+  }
+
+  .royal-slots div {
+    gap: 8px;
+    padding: 9px;
+  }
+
+  .royal-footer h2 {
+    font-size: 19px;
+  }
+}
+
+/* Accessibility: reduce movement where requested */
+@media (prefers-reduced-motion: reduce) {
+  .royal-estate *,
+  .royal-estate *:before,
+  .royal-estate *:after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
