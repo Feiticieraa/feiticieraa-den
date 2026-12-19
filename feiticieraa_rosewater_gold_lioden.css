@@ -986,35 +986,97 @@ input[type="submit"]:hover {
 }
 
 
-/* =====================================
-   ROYAL ESTATE — MULTI-COLUMN LAYOUT
-===================================== */
+
+/* ==========================================
+   ROYAL ESTATE — FIXED DASHBOARD
+   Flexbox layout for Lioden compatibility
+========================================== */
 
 .royal-grid {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 16px !important;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
   align-items: stretch !important;
+
   width: 100% !important;
+  max-width: 100% !important;
   margin: 20px auto !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+
+  clear: both !important;
+  float: none !important;
+  gap: 14px !important;
 }
 
-.royal-grid .royal-box {
-  width: 100% !important;
+.royal-grid > .royal-box {
+  display: block !important;
+
+  flex: 0 0 calc(50% - 7px) !important;
+  width: calc(50% - 7px) !important;
+  max-width: calc(50% - 7px) !important;
   min-width: 0 !important;
+
+  float: none !important;
+  clear: none !important;
+  position: relative !important;
+
   margin: 0 !important;
   box-sizing: border-box !important;
 }
 
-/* Compact cards */
+/* Compact content */
 .royal-grid .royal-box-content {
   padding: 14px !important;
+  height: auto !important;
 }
 
 .royal-grid .royal-box-heading {
-  font-size: 19px !important;
-  padding: 12px 6px !important;
+  font-size: 17px !important;
   letter-spacing: 1px !important;
+  padding: 12px 5px !important;
+}
+
+/* Keep cards from stretching unnecessarily */
+.royal-grid .royal-mini-card {
+  padding: 10px !important;
+  gap: 8px !important;
+}
+
+.royal-grid .royal-mini-card > span {
+  min-width: 30px !important;
+  height: 30px !important;
+}
+
+.royal-grid .royal-list li {
+  overflow-wrap: anywhere !important;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+  .royal-grid {
+    gap: 9px !important;
+    justify-content: center !important;
+  }
+
+  .royal-grid > .royal-box {
+    flex: 0 0 calc(50% - 5px) !important;
+    width: calc(50% - 5px) !important;
+    max-width: calc(50% - 5px) !important;
+  }
+
+  .royal-grid .royal-box-content {
+    padding: 9px !important;
+    font-size: 11px !important;
+  }
+
+  .royal-grid .royal-box-heading {
+    font-size: 13px !important;
+    letter-spacing: 0 !important;
+  }
+}
+;
 }
 
 /* Commission panel stays full width */
