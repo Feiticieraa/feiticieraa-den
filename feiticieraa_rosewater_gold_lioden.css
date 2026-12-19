@@ -1,11 +1,14 @@
 
 /* =====================================================
    FEITICIERAA — THE ROYAL ESTATE
-   Gothic Romance | Rosewater | Antique Gold
-   Complete Lioden Territory Stylesheet
+   Gothic Romance / Rosewater / Antique Gold
+   Complete Lioden Stylesheet
 ===================================================== */
 
+/* GOOGLE FONTS */
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap');
+
 
 /* =====================================================
    01. COLOUR PALETTE
@@ -25,11 +28,11 @@
   --ink: #44343d;
   --muted: #876b79;
   --border: #b985a0;
-  --shadow: rgba(36,21,29,.22);
 }
 
+
 /* =====================================================
-   02. GENERAL PAGE BACKGROUND
+   02. PAGE BACKGROUND
 ===================================================== */
 
 body {
@@ -37,8 +40,8 @@ body {
 
   background-image:
     linear-gradient(
-      rgba(36,21,29,.13),
-      rgba(36,21,29,.13)
+      rgba(36,21,29,.12),
+      rgba(36,21,29,.12)
     ),
     url("https://i.pinimg.com/736x/60/f3/37/60f337b0140bec36c34fc1924c859635.jpg") !important;
 
@@ -50,21 +53,16 @@ body {
   font-family: 'Nunito', sans-serif !important;
 }
 
-/* Main page containers */
-
-.main,
-.col-md-9,
-.col-md-3 {
-  background-color: transparent !important;
-}
-
 .main {
-  background: rgba(248,240,232,.88) !important;
+  background: rgba(248,240,232,.82) !important;
   border-left: 1px solid var(--gold) !important;
   border-right: 1px solid var(--gold) !important;
 }
 
-/* Typography */
+.col-md-9,
+.col-md-3 {
+  background: transparent !important;
+}
 
 h1, h2, h3, h4, h5,
 .h1, .h2, .h3 {
@@ -72,22 +70,15 @@ h1, h2, h3, h4, h5,
   color: var(--wine) !important;
 }
 
-p {
-  line-height: 1.7;
-}
-
-/* Links */
-
-a,
-a:visited {
+a, a:visited {
   color: #80566c !important;
-  transition: color .25s ease !important;
 }
 
 a:hover {
   color: #a77b45 !important;
   text-decoration: none !important;
 }
+
 
 /* =====================================================
    03. NAVIGATION
@@ -125,7 +116,6 @@ a:hover {
   color: var(--parchment) !important;
   font-family: 'Cormorant Garamond', serif !important;
   font-size: 17px !important;
-  transition: all .25s ease !important;
 }
 
 .navbar-default .navbar-nav > li > a:hover,
@@ -133,6 +123,7 @@ a:hover {
   background: rgba(255,255,255,.09) !important;
   color: var(--light-gold) !important;
 }
+
 
 /* =====================================================
    04. NATIVE LIODEN PANELS
@@ -142,7 +133,7 @@ a:hover {
   background: rgba(248,240,232,.94) !important;
   border: 1px solid var(--border) !important;
   border-radius: 9px !important;
-  box-shadow: 0 4px 14px var(--shadow) !important;
+  box-shadow: 0 4px 14px rgba(36,21,29,.15) !important;
   overflow: hidden;
 }
 
@@ -157,15 +148,13 @@ a:hover {
   border-color: var(--border) !important;
 }
 
-.panel-heading h1,
-.panel-heading h2,
-.panel-heading h3,
 .panel-heading a {
   color: var(--parchment) !important;
 }
 
+
 /* =====================================================
-   05. NATIVE LIODEN TABLES
+   05. NATIVE TABLES
 ===================================================== */
 
 .table,
@@ -174,7 +163,7 @@ a:hover {
 .inner-table {
   background: rgba(248,240,232,.94) !important;
   color: var(--ink) !important;
-  border-color: rgba(189,149,96,.45) !important;
+  border-color: rgba(189,149,96,.4) !important;
 }
 
 .table > thead > tr > th,
@@ -190,8 +179,7 @@ a:hover {
   color: var(--parchment) !important;
 }
 
-.table > tbody > tr > td,
-.table > tbody > tr > th {
+.table > tbody > tr > td {
   border-color: rgba(189,149,96,.4) !important;
 }
 
@@ -199,26 +187,12 @@ a:hover {
   background: rgba(234,216,220,.55) !important;
 }
 
-.inner-table .right,
-tr.right,
-td.right {
-  background: rgba(234,216,220,.65) !important;
-  color: var(--ink) !important;
-}
-
-.inner-table .left {
-  background: var(--parchment) !important;
-  color: var(--ink) !important;
-}
-
-/* Breadcrumbs */
-
 .breadcrumb {
   background: rgba(248,240,232,.9) !important;
   border: 1px solid var(--border) !important;
   border-radius: 7px !important;
-  color: var(--wine) !important;
 }
+
 
 /* =====================================================
    06. BUTTONS AND INPUTS
@@ -240,7 +214,6 @@ input[type="submit"] {
   color: var(--parchment) !important;
   border: 1px solid var(--gold) !important;
   border-radius: 6px !important;
-  transition: all .25s ease !important;
 }
 
 .btn:hover,
@@ -250,8 +223,9 @@ input[type="submit"]:hover {
   color: var(--light-gold) !important;
 }
 
+
 /* =====================================================
-   07. MAIN ROYAL WRAPPER
+   07. ROYAL ESTATE WRAPPER
 ===================================================== */
 
 .royal-estate {
@@ -270,8 +244,8 @@ input[type="submit"]:hover {
 
   background:
     linear-gradient(
-      rgba(36,21,29,.28),
-      rgba(36,21,29,.28)
+      rgba(36,21,29,.20),
+      rgba(36,21,29,.20)
     ),
     url("https://i.pinimg.com/736x/60/f3/37/60f337b0140bec36c34fc1924c859635.jpg")
     center center / cover fixed;
@@ -282,8 +256,9 @@ input[type="submit"]:hover {
   box-shadow: 0 8px 30px rgba(36,21,29,.25);
 }
 
+
 /* =====================================================
-   08. ROYAL HEADER
+   08. HEADER
 ===================================================== */
 
 .royal-banner {
@@ -304,7 +279,7 @@ input[type="submit"]:hover {
   border: 2px solid var(--gold);
   border-radius: 8px;
 
-  box-shadow: 0 6px 18px var(--shadow);
+  box-shadow: 0 6px 18px rgba(36,21,29,.2);
   overflow: hidden;
 }
 
@@ -347,7 +322,6 @@ input[type="submit"]:hover {
   font-size: 34px;
   letter-spacing: 4px;
   margin: 7px 0;
-  text-shadow: 2px 2px 5px rgba(0,0,0,.3);
 }
 
 .royal-subtitle {
@@ -370,8 +344,9 @@ input[type="submit"]:hover {
   letter-spacing: 1px;
 }
 
+
 /* =====================================================
-   09. QUEEN'S PORTRAIT
+   09. QUEEN'S MAIN PORTRAIT
 ===================================================== */
 
 .royal-portrait-section {
@@ -415,16 +390,11 @@ input[type="submit"]:hover {
     0 0 0 6px var(--gold),
     0 10px 25px rgba(0,0,0,.4);
 
-  transition: transform .3s ease, box-shadow .3s ease;
+  transition: transform .3s ease;
 }
 
 .royal-portrait-frame:hover {
   transform: translateY(-3px);
-
-  box-shadow:
-    0 0 0 4px var(--plum),
-    0 0 0 7px var(--light-gold),
-    0 14px 30px rgba(0,0,0,.4);
 }
 
 .royal-portrait-inner {
@@ -456,8 +426,9 @@ input[type="submit"]:hover {
   text-shadow: 1px 2px 4px var(--plum);
 }
 
+
 /* =====================================================
-   10. FLOATING DECORATIVE ICONS
+   10. HOVER NAVIGATION ICONS
 ===================================================== */
 
 .royal-hotspots {
@@ -508,11 +479,9 @@ input[type="submit"]:hover {
   border-color: var(--light-gold);
 
   transform: translateY(-5px) rotate(8deg);
-
-  box-shadow: 0 5px 15px rgba(0,0,0,.4);
 }
 
-/* Hover tooltip */
+/* Tooltip */
 
 .royal-icon:after {
   content: attr(title);
@@ -554,8 +523,9 @@ input[type="submit"]:hover {
   transform: translateX(-50%) translateY(0);
 }
 
+
 /* =====================================================
-   11. DECORATIVE DIVIDERS
+   11. DIVIDERS
 ===================================================== */
 
 .royal-divider {
@@ -588,9 +558,9 @@ input[type="submit"]:hover {
   border-radius: 20px;
 }
 
+
 /* =====================================================
-   12. INFORMATION CARDS
-   Softer parchment, minimal borders
+   12. GENERAL INFORMATION BOXES
 ===================================================== */
 
 .royal-box {
@@ -603,7 +573,6 @@ input[type="submit"]:hover {
   padding: 0;
 
   color: var(--ink);
-
   background: var(--card);
 
   border: 1px solid var(--border);
@@ -614,25 +583,18 @@ input[type="submit"]:hover {
   overflow: hidden;
 }
 
-/* No old decorative double gold frames */
-
 .royal-box:before {
   display: none !important;
 }
-
-/* Burgundy card headers */
 
 .royal-box-heading {
   padding: 14px 10px;
 
   color: var(--blush);
-
   background: var(--wine);
 
   border: 0;
   border-bottom: 2px solid var(--border);
-
-  border-radius: 0;
 
   font-family: 'Cormorant Garamond', serif;
   font-size: 20px;
@@ -642,16 +604,11 @@ input[type="submit"]:hover {
   text-align: center;
 }
 
-/* Card contents */
-
 .royal-box-content {
   padding: 18px;
 
   color: var(--ink);
-
   background: var(--card);
-
-  border-radius: 0;
 
   font-size: 12px;
   line-height: 1.75;
@@ -680,8 +637,9 @@ input[type="submit"]:hover {
   margin-top: 17px;
 }
 
+
 /* =====================================================
-   13. FEATURED COMMISSION CARD
+   13. COMMISSION FEATURE
 ===================================================== */
 
 .royal-featured {
@@ -698,7 +656,6 @@ input[type="submit"]:hover {
   padding: 17px 12px;
 
   color: var(--light-gold);
-
   background: var(--plum);
 
   border-bottom: 2px solid var(--gold);
@@ -706,8 +663,6 @@ input[type="submit"]:hover {
   font-size: 23px;
   letter-spacing: 2px;
 }
-
-/* Commission announcement */
 
 .royal-announcement {
   margin: 0 auto 18px;
@@ -717,14 +672,11 @@ input[type="submit"]:hover {
   background: var(--wine);
 
   border-left: 4px solid var(--gold);
-
   border-radius: 4px;
 
   font-weight: 700;
   letter-spacing: 1px;
 }
-
-/* USD highlight */
 
 .royal-highlight {
   margin: 18px 0;
@@ -740,8 +692,6 @@ input[type="submit"]:hover {
   letter-spacing: 1px;
 }
 
-/* Subheadings */
-
 .royal-subheading {
   margin: 24px 0 13px;
   padding: 10px;
@@ -756,15 +706,14 @@ input[type="submit"]:hover {
   letter-spacing: 2px;
 }
 
+
 /* =====================================================
    14. PAYMENT METHODS
 ===================================================== */
 
 .royal-payment-list {
   max-width: 460px;
-
   margin: 0 auto;
-
   text-align: left;
 }
 
@@ -794,8 +743,9 @@ input[type="submit"]:hover {
   text-align: right;
 }
 
+
 /* =====================================================
-   15. WISHLIST AND CUSTOM LISTS
+   15. LISTS AND WISHLIST
 ===================================================== */
 
 .royal-list {
@@ -839,6 +789,34 @@ input[type="submit"]:hover {
   transform: translateX(3px);
 }
 
+/* Custom Decor separation */
+
+.royal-wishlist-divider {
+  margin: 25px -5px 15px;
+  padding: 13px 5px;
+
+  color: var(--light-gold);
+  background: var(--wine);
+
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  text-align: center;
+}
+
+.royal-decor-list li {
+  background: rgba(198,154,170,.20);
+  border-left: 3px solid var(--mauve);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+
 /* =====================================================
    16. COMMISSION SLOTS
 ===================================================== */
@@ -846,7 +824,6 @@ input[type="submit"]:hover {
 .royal-slots {
   max-width: 490px;
   margin: 0 auto;
-
   text-align: left;
 }
 
@@ -917,6 +894,7 @@ input[type="submit"]:hover {
   font-style: italic;
 }
 
+
 /* =====================================================
    17. ARCHIVE MINI CARDS
 ===================================================== */
@@ -933,7 +911,6 @@ input[type="submit"]:hover {
   text-align: left;
 
   color: var(--ink);
-
   background: #e4d2d4;
 
   border: 0;
@@ -983,6 +960,7 @@ input[type="submit"]:hover {
   font-size: 10px;
 }
 
+
 /* =====================================================
    18. ROYAL LINKS
 ===================================================== */
@@ -999,7 +977,6 @@ input[type="submit"]:hover {
   padding: 12px;
 
   color: var(--wine) !important;
-
   background: #e4d2d4;
 
   border: 0;
@@ -1015,14 +992,51 @@ input[type="submit"]:hover {
 
 .royal-link-list a:hover {
   color: var(--plum) !important;
-
   background: #ddc4cc;
-
   padding-left: 18px;
 }
 
+
 /* =====================================================
-   19. TWO COLUMN ROYAL DASHBOARD
+   19. QUEEN THUMBNAIL
+===================================================== */
+
+.royal-thumbnail-frame {
+  width: 100%;
+  max-width: 230px;
+
+  margin: 10px auto 18px;
+  padding: 7px;
+
+  box-sizing: border-box;
+
+  background: var(--wine);
+
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+
+  box-shadow: 0 5px 16px rgba(36,21,29,.22);
+
+  transition: transform .3s ease;
+}
+
+.royal-thumbnail-frame:hover {
+  transform: scale(1.04);
+}
+
+.royal-thumbnail {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  border: 2px solid var(--blush);
+  border-radius: 50%;
+}
+
+
+/* =====================================================
+   20. TWO COLUMN DASHBOARD
    Table layout for Lioden compatibility
 ===================================================== */
 
@@ -1063,8 +1077,6 @@ input[type="submit"]:hover {
   border: 0 !important;
 }
 
-/* Cards inside the dashboard */
-
 .royal-layout .royal-box {
   display: block !important;
 
@@ -1074,11 +1086,8 @@ input[type="submit"]:hover {
   margin: 0 !important;
 
   box-sizing: border-box !important;
-
   float: none !important;
 }
-
-/* Compact dashboard cards */
 
 .royal-layout .royal-box-heading {
   padding: 12px 5px !important;
@@ -1089,17 +1098,12 @@ input[type="submit"]:hover {
 
 .royal-layout .royal-box-content {
   padding: 12px !important;
-
   font-size: 11px !important;
 }
 
-.royal-layout .royal-mini-card {
-  padding: 9px !important;
-  gap: 7px !important;
-}
 
 /* =====================================================
-   20. DECORATIVE FOOTER
+   21. FOOTER
 ===================================================== */
 
 .royal-footer {
@@ -1122,7 +1126,7 @@ input[type="submit"]:hover {
 
   border-radius: 6px;
 
-  box-shadow: 0 5px 15px var(--shadow);
+  box-shadow: 0 5px 15px rgba(36,21,29,.22);
 }
 
 .royal-footer h2 {
@@ -1154,18 +1158,17 @@ input[type="submit"]:hover {
   margin: 8px;
 }
 
+
 /* =====================================================
-   21. MOBILE RESPONSIVENESS
+   22. MOBILE RESPONSIVENESS
 ===================================================== */
 
 @media screen and (max-width: 600px) {
 
   .royal-estate {
     width: 100%;
-
     margin: 8px auto;
     padding: 9px;
-
     border-radius: 8px;
   }
 
@@ -1237,7 +1240,8 @@ input[type="submit"]:hover {
     padding: 9px;
   }
 
-  /* Keep dashboard two columns */
+  /* Preserve two columns on mobile */
+
   .royal-layout {
     width: 100% !important;
 
@@ -1255,7 +1259,6 @@ input[type="submit"]:hover {
   .royal-layout .royal-box-heading {
     font-size: 14px !important;
     letter-spacing: 0 !important;
-
     padding: 10px 3px !important;
   }
 
@@ -1288,24 +1291,33 @@ input[type="submit"]:hover {
     font-size: 9px !important;
   }
 
+  .royal-thumbnail-frame {
+    max-width: 180px;
+  }
+
   .royal-footer h2 {
     font-size: 19px;
   }
+
 }
 
+
 /* =====================================================
-   22. ACCESSIBILITY
+   23. REDUCED MOTION
 ===================================================== */
 
 @media (prefers-reduced-motion: reduce) {
+
   .royal-estate *,
   .royal-estate *:before,
   .royal-estate *:after {
     transition: none !important;
     animation: none !important;
   }
+
 }
 
+
 /* =====================================================
-   END — FEITICIERAA ROYAL ESTATE
+   END OF FEITICIERAA ROYAL ESTATE
 ===================================================== */
