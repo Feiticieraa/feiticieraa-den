@@ -1282,6 +1282,38 @@ input[type="submit"]:hover {
 }
 
 
+/* COMMISSIONS REPLACE ARCHIVES */
+
+.royal-commission-box {
+  height: 390px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+}
+
+.royal-commission-content {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+.royal-commission-content .royal-spoiler-content {
+  text-align: left;
+}
+
+.royal-commission-content .royal-spoiler {
+  margin-top: 18px;
+}
+
+@media screen and (max-width: 600px) {
+  .royal-commission-box {
+    height: 340px !important;
+  }
+}
+
+
 /* =====================================================
    END — FEITICIERAA ROYAL ESTATE
 ===================================================== */
