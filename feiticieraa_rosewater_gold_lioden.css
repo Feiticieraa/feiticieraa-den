@@ -5,8 +5,6 @@
    Complete Lioden Stylesheet
 ===================================================== */
 
-/* GOOGLE FONTS */
-
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap');
 
 
@@ -32,7 +30,7 @@
 
 
 /* =====================================================
-   02. PAGE BACKGROUND
+   02. GENERAL PAGE
 ===================================================== */
 
 body {
@@ -258,7 +256,7 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   08. HEADER
+   08. ROYAL HEADER
 ===================================================== */
 
 .royal-banner {
@@ -428,7 +426,7 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   10. HOVER NAVIGATION ICONS
+   10. HOVER NAVIGATION
 ===================================================== */
 
 .royal-hotspots {
@@ -481,8 +479,6 @@ input[type="submit"]:hover {
   transform: translateY(-5px) rotate(8deg);
 }
 
-/* Tooltip */
-
 .royal-icon:after {
   content: attr(title);
 
@@ -519,13 +515,12 @@ input[type="submit"]:hover {
 .royal-icon:hover:after {
   opacity: 1;
   visibility: visible;
-
   transform: translateX(-50%) translateY(0);
 }
 
 
 /* =====================================================
-   11. DIVIDERS
+   11. DECORATIVE DIVIDERS
 ===================================================== */
 
 .royal-divider {
@@ -560,7 +555,7 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   12. GENERAL INFORMATION BOXES
+   12. GENERAL BOXES
 ===================================================== */
 
 .royal-box {
@@ -639,113 +634,128 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   13. COMMISSION FEATURE
+   13. COMPACT COMMISSION ANNOUNCEMENT
 ===================================================== */
 
-.royal-featured {
-  width: 100%;
+.royal-commission {
+  width: 88%;
+  max-width: 460px;
 
-  background: var(--card);
+  margin: 12px auto 18px;
+  padding: 9px 12px;
 
-  border: 2px solid var(--mauve);
-
-  box-shadow: 0 7px 18px rgba(36,21,29,.22);
-}
-
-.royal-featured .royal-box-heading {
-  padding: 17px 12px;
-
-  color: var(--light-gold);
-  background: var(--plum);
-
-  border-bottom: 2px solid var(--gold);
-
-  font-size: 23px;
-  letter-spacing: 2px;
-}
-
-.royal-announcement {
-  margin: 0 auto 18px;
-  padding: 13px;
-
-  color: var(--parchment);
-  background: var(--wine);
-
-  border-left: 4px solid var(--gold);
-  border-radius: 4px;
-
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-.royal-highlight {
-  margin: 18px 0;
-  padding: 12px;
+  box-sizing: border-box;
 
   color: var(--wine);
-  background: var(--blush);
+  background: rgba(248,240,232,.94);
 
-  border: 1px dashed var(--border);
-  border-radius: 4px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
 
+  box-shadow: 0 2px 7px rgba(36,21,29,.10);
+
+  text-align: center;
+  font-size: 11px;
+}
+
+.royal-commission-title {
+  color: var(--wine);
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
   font-weight: 700;
+
   letter-spacing: 1px;
 }
 
-.royal-subheading {
-  margin: 24px 0 13px;
-  padding: 10px;
-
-  color: var(--parchment);
-  background: var(--mauve);
-
-  border-bottom: 2px solid var(--border);
-
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 19px;
-  letter-spacing: 2px;
+.royal-commission > p {
+  margin: 4px 0 7px;
+  color: var(--muted);
+  font-size: 10px;
 }
 
-
-/* =====================================================
-   14. PAYMENT METHODS
-===================================================== */
-
-.royal-payment-list {
-  max-width: 460px;
-  margin: 0 auto;
+.royal-spoiler {
+  margin-top: 7px;
   text-align: left;
 }
 
-.royal-payment-list div {
-  display: flex;
+.royal-spoiler summary {
+  display: block;
 
-  justify-content: space-between;
-  align-items: center;
+  padding: 7px;
 
-  gap: 12px;
-
-  margin: 7px 0;
-  padding: 10px 13px;
-
+  color: var(--wine);
   background: var(--blush);
 
-  border-left: 3px solid var(--mauve);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 12px;
+  font-weight: 700;
+
+  text-align: center;
+  cursor: pointer;
+  list-style: none;
+}
+
+.royal-spoiler summary::-webkit-details-marker {
+  display: none;
+}
+
+.royal-spoiler[open] summary {
+  background: var(--wine);
+  color: var(--parchment);
+}
+
+.royal-spoiler-content {
+  padding: 12px;
+  margin-top: 5px;
+
+  background: var(--parchment);
+
+  border: 1px solid var(--border);
+  border-radius: 4px;
+
+  text-align: left;
+  line-height: 1.7;
+}
+
+.royal-spoiler-content h3 {
+  color: var(--wine) !important;
+
+  font-size: 16px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 5px;
+}
+
+.royal-spoiler-content a {
+  display: block;
+  padding: 9px;
+
+  color: var(--parchment) !important;
+  background: var(--wine);
+
+  text-align: center;
   border-radius: 4px;
 }
 
-.royal-payment-list b {
-  color: var(--wine);
+.royal-commission-slots p {
+  padding: 8px;
+  margin: 6px 0;
+
+  background: var(--blush);
+  border-left: 3px solid var(--mauve);
 }
 
-.royal-payment-list span {
-  overflow-wrap: anywhere;
-  text-align: right;
+.royal-commission-slots b {
+  float: right;
+  color: #637b55;
 }
 
 
 /* =====================================================
-   15. LISTS AND WISHLIST
+   14. WISHLIST
 ===================================================== */
 
 .royal-list {
@@ -786,10 +796,7 @@ input[type="submit"]:hover {
 
 .royal-list li:hover {
   background: var(--blush);
-  transform: translateX(3px);
 }
-
-/* Custom Decor separation */
 
 .royal-wishlist-divider {
   margin: 25px -5px 15px;
@@ -818,85 +825,7 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   16. COMMISSION SLOTS
-===================================================== */
-
-.royal-slots {
-  max-width: 490px;
-  margin: 0 auto;
-  text-align: left;
-}
-
-.royal-slots div {
-  display: flex;
-
-  align-items: center;
-  gap: 12px;
-
-  margin: 9px 0;
-  padding: 11px;
-
-  background: var(--blush);
-
-  border-left: 3px solid var(--mauve);
-  border-radius: 4px;
-
-  transition: background .25s ease;
-}
-
-.royal-slots div:hover {
-  background: #dfc5cf;
-}
-
-.royal-slots span {
-  display: flex;
-
-  align-items: center;
-  justify-content: center;
-
-  min-width: 32px;
-  height: 32px;
-
-  color: var(--light-gold);
-  background: var(--wine);
-
-  border-radius: 50%;
-
-  font-family: 'Cormorant Garamond', serif;
-}
-
-.royal-slots b {
-  flex: 1;
-  color: var(--wine);
-}
-
-.royal-slots em {
-  color: #637b55;
-
-  font-size: 10px;
-  font-style: normal;
-  font-weight: 700;
-
-  letter-spacing: 1px;
-}
-
-.royal-thankyou {
-  margin-top: 24px !important;
-  padding: 14px;
-
-  color: var(--wine);
-
-  background: rgba(198,154,170,.15);
-
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-
-  font-style: italic;
-}
-
-
-/* =====================================================
-   17. ARCHIVE MINI CARDS
+   15. ARCHIVE CARDS
 ===================================================== */
 
 .royal-mini-card {
@@ -962,7 +891,7 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   18. ROYAL LINKS
+   16. ROYAL LINKS
 ===================================================== */
 
 .royal-link-list {
@@ -998,7 +927,7 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   19. QUEEN THUMBNAIL
+   17. QUEEN THUMBNAIL
 ===================================================== */
 
 .royal-thumbnail-frame {
@@ -1036,8 +965,7 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   20. TWO COLUMN DASHBOARD
-   Table layout for Lioden compatibility
+   18. TWO COLUMN DASHBOARD
 ===================================================== */
 
 .royal-layout {
@@ -1078,32 +1006,93 @@ input[type="submit"]:hover {
 }
 
 .royal-layout .royal-box {
-  display: block !important;
+  display: flex !important;
+  flex-direction: column !important;
 
   width: 100% !important;
   max-width: 100% !important;
 
   margin: 0 !important;
 
+  min-height: 0 !important;
+
+  overflow: hidden !important;
   box-sizing: border-box !important;
   float: none !important;
 }
 
-.royal-layout .royal-box-heading {
-  padding: 12px 5px !important;
 
-  font-size: 17px !important;
-  letter-spacing: 1px !important;
+/* =====================================================
+   19. MATCHING HEIGHTS AND INTERNAL SCROLLBARS
+===================================================== */
+
+/* Wishlist and Archives */
+
+.royal-layout tr:first-child .royal-box {
+  height: 390px !important;
 }
 
+/* Links and Extras */
+
+.royal-layout tr:nth-child(2) .royal-box {
+  height: 300px !important;
+}
+
+/* Headings remain visible */
+
+.royal-layout .royal-box-heading {
+  flex: 0 0 auto !important;
+}
+
+/* Scrollable box contents */
+
 .royal-layout .royal-box-content {
-  padding: 12px !important;
-  font-size: 11px !important;
+  flex: 1 1 auto !important;
+
+  min-height: 0 !important;
+  height: auto !important;
+
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--mauve) var(--blush);
+
+  overscroll-behavior: contain;
+}
+
+/* Scrollbar appearance */
+
+.royal-layout .royal-box-content::-webkit-scrollbar {
+  width: 5px;
+}
+
+.royal-layout .royal-box-content::-webkit-scrollbar-track {
+  background: var(--blush);
+}
+
+.royal-layout .royal-box-content::-webkit-scrollbar-thumb {
+  background: var(--mauve);
+  border-radius: 10px;
+}
+
+/* Archive scrolling */
+
+.royal-archive-box {
+  height: 390px !important;
+}
+
+.royal-archive-content {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
 }
 
 
 /* =====================================================
-   21. FOOTER
+   20. FOOTER
 ===================================================== */
 
 .royal-footer {
@@ -1160,7 +1149,7 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   22. MOBILE RESPONSIVENESS
+   21. MOBILE RESPONSIVENESS
 ===================================================== */
 
 @media screen and (max-width: 600px) {
@@ -1223,32 +1212,15 @@ input[type="submit"]:hover {
     font-size: 11px;
   }
 
-  .royal-featured .royal-box-heading {
-    font-size: 19px;
+  .royal-commission {
+    width: 94%;
+    margin: 10px auto;
   }
-
-  .royal-payment-list div {
-    flex-wrap: wrap;
-  }
-
-  .royal-payment-list span {
-    text-align: left;
-  }
-
-  .royal-slots div {
-    gap: 8px;
-    padding: 9px;
-  }
-
-  /* Preserve two columns on mobile */
 
   .royal-layout {
     width: 100% !important;
-
     table-layout: fixed !important;
-
     border-spacing: 7px !important;
-
     margin: 12px 0 !important;
   }
 
@@ -1256,14 +1228,22 @@ input[type="submit"]:hover {
     width: 50% !important;
   }
 
+  .royal-layout tr:first-child .royal-box {
+    height: 340px !important;
+  }
+
+  .royal-layout tr:nth-child(2) .royal-box {
+    height: 270px !important;
+  }
+
   .royal-layout .royal-box-heading {
-    font-size: 14px !important;
+    font-size: 13px !important;
     letter-spacing: 0 !important;
     padding: 10px 3px !important;
   }
 
   .royal-layout .royal-box-content {
-    padding: 8px !important;
+    padding: 9px !important;
     font-size: 10px !important;
   }
 
@@ -1303,282 +1283,5 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
-   23. REDUCED MOTION
-===================================================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-  .royal-estate *,
-  .royal-estate *:before,
-  .royal-estate *:after {
-    transition: none !important;
-    animation: none !important;
-  }
-
-}
-
-/* =====================================================
-   ROYAL ESTATE — COMPACT COMMISSIONS
-===================================================== */
-
-.royal-commission {
-  width: 100%;
-  max-width: 620px;
-  box-sizing: border-box;
-
-  margin: 16px auto;
-  padding: 14px;
-
-  color: #44343d;
-  background: #eee3d9;
-
-  border: 1px solid #b985a0;
-  border-radius: 7px;
-
-  box-shadow: 0 4px 12px rgba(36,21,29,.16);
-
-  text-align: center;
-  font-size: 12px;
-}
-
-.royal-commission-heading {
-  padding: 11px;
-
-  color: #e9cda7;
-  background: #392630;
-
-  border-bottom: 2px solid #bd9560;
-
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 19px;
-  letter-spacing: 2px;
-}
-
-.royal-commission > p {
-  margin: 12px 0;
-  line-height: 1.6;
-}
-
-/* Spoiler trigger */
-
-.royal-spoiler {
-  margin-top: 12px;
-  text-align: left;
-}
-
-.royal-spoiler summary {
-  display: block;
-  padding: 12px;
-
-  color: #f8f0e8;
-  background: #593744;
-
-  border: 1px solid #bd9560;
-  border-radius: 5px;
-
-  text-align: center;
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 15px;
-  font-weight: 700;
-
-  letter-spacing: 1px;
-  cursor: pointer;
-  list-style: none;
-}
-
-.royal-spoiler summary::-webkit-details-marker {
-  display: none;
-}
-
-.royal-spoiler summary:after {
-  content: " ＋";
-  color: #e9cda7;
-}
-
-.royal-spoiler[open] summary:after {
-  content: " −";
-}
-
-/* Expanded content */
-
-.royal-spoiler-content {
-  padding: 14px;
-
-  background: #f8f0e8;
-
-  border: 1px solid #c69aaa;
-  border-top: 0;
-
-  border-radius: 0 0 5px 5px;
-
-  line-height: 1.7;
-}
-
-.royal-spoiler-content h3 {
-  margin: 17px 0 8px;
-  padding-bottom: 5px;
-
-  color: #593744 !important;
-
-  border-bottom: 1px solid #c69aaa;
-
-  font-family: 'Cormorant Garamond', serif;
-  letter-spacing: 1px;
-}
-
-.royal-spoiler-content a {
-  display: block;
-  padding: 10px;
-
-  color: #f8f0e8 !important;
-  background: #593744;
-
-  text-align: center;
-  border-radius: 4px;
-}
-
-.royal-commission-slots p {
-  padding: 8px;
-  margin: 6px 0;
-
-  background: #ead8dc;
-  border-left: 3px solid #806174;
-}
-
-.royal-commission-slots b {
-  float: right;
-  color: #637b55;
-}
-
-
-/* =====================================================
-   ROYAL ESTATE — MATCHING SCROLLBOXES
-===================================================== */
-
-/* Keep the dashboard table aligned */
-
-.royal-layout {
-  width: 100% !important;
-  table-layout: fixed !important;
-  border-spacing: 9px !important;
-}
-
-/* Both columns in each row match */
-
-.royal-layout tr {
-  vertical-align: top !important;
-}
-
-.royal-layout td {
-  width: 50% !important;
-  vertical-align: top !important;
-  padding: 0 !important;
-}
-
-/* First row: Wishlist + Archives */
-
-.royal-layout tr:first-child .royal-box {
-  height: 440px !important;
-}
-
-/* Second row: Links + Extras */
-
-.royal-layout tr:nth-child(2) .royal-box {
-  height: 320px !important;
-}
-
-/* Make each card a fixed-height flex container */
-
-.royal-layout .royal-box {
-  display: flex !important;
-  flex-direction: column !important;
-
-  width: 100% !important;
-  min-height: 0 !important;
-
-  margin: 0 !important;
-
-  overflow: hidden !important;
-  box-sizing: border-box !important;
-}
-
-/* Keep headings visible */
-
-.royal-layout .royal-box-heading {
-  flex: 0 0 auto !important;
-}
-
-/* Scroll only the contents */
-
-.royal-layout .royal-box-content {
-  flex: 1 1 auto !important;
-
-  min-height: 0 !important;
-  height: auto !important;
-
-  overflow-y: auto !important;
-  overflow-x: hidden !important;
-
-  scrollbar-width: thin;
-  scrollbar-color: #806174 #ead8dc;
-
-  overscroll-behavior: contain;
-}
-
-/* Webkit scrollbars */
-
-.royal-layout .royal-box-content::-webkit-scrollbar {
-  width: 6px;
-}
-
-.royal-layout .royal-box-content::-webkit-scrollbar-track {
-  background: #ead8dc;
-}
-
-.royal-layout .royal-box-content::-webkit-scrollbar-thumb {
-  background: #806174;
-  border-radius: 10px;
-}
-
-
-/* =====================================================
-   MOBILE ADJUSTMENTS
-===================================================== */
-
-@media screen and (max-width: 600px) {
-
-  .royal-commission {
-    padding: 9px;
-  }
-
-  .royal-commission-heading {
-    font-size: 17px;
-  }
-
-  .royal-layout {
-    border-spacing: 7px !important;
-  }
-
-  .royal-layout tr:first-child .royal-box {
-    height: 390px !important;
-  }
-
-  .royal-layout tr:nth-child(2) .royal-box {
-    height: 285px !important;
-  }
-
-  .royal-layout .royal-box-content {
-    padding: 9px !important;
-  }
-
-  .royal-layout .royal-box-heading {
-    font-size: 13px !important;
-    padding: 10px 3px !important;
-  }
-
-}
-
-
-/* =====================================================
-   END OF FEITICIERAA ROYAL ESTATE
+   END — FEITICIERAA ROYAL ESTATE
 ===================================================== */
