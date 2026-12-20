@@ -1315,5 +1315,287 @@ input[type="submit"]:hover {
 
 
 /* =====================================================
+   FEITICIERAA — DARK BOTANICAL ROYALTY
+   New portrait, mascot and cave additions
+===================================================== */
+
+
+/* 01. DEEPEN THE EXISTING PALETTE */
+
+:root {
+  --plum: #1d101d;
+  --deep-plum: #301629;
+  --wine: #4b1c35;
+  --mauve: #75415f;
+  --rose: #a66b88;
+  --blush: #d7b9ca;
+  --parchment: #f2e8e9;
+  --card: #e9dce2;
+  --gold: #a98761;
+  --light-gold: #d9bd91;
+  --ink: #382531;
+  --muted: #806477;
+  --border: #96647f;
+}
+
+/* Darker, richer panel headings */
+.panel-heading,
+.royal-box-heading {
+  background: linear-gradient(
+    115deg,
+    #24111f,
+    #55223f 65%,
+    #75415f
+  ) !important;
+  border-bottom-color: #96647f !important;
+}
+
+/* Richer links */
+a,
+a:visited {
+  color: #75415f !important;
+}
+
+a:hover {
+  color: #a98761 !important;
+}
+
+
+/* =====================================================
+   02. QUEEN'S ORNATE PORTRAIT FRAME
+===================================================== */
+
+.royal-portrait-frame {
+  position: relative !important;
+  isolation: isolate;
+
+  padding: 13px !important;
+
+  background:
+    linear-gradient(
+      145deg,
+      #21101e,
+      #54213e 35%,
+      #291322 70%,
+      #8b5a70
+    ) !important;
+
+  border: 2px solid #b18a68 !important;
+  border-radius: 5px !important;
+
+  box-shadow:
+    0 0 0 3px #291322,
+    0 0 0 5px #8c5c75,
+    0 0 0 7px rgba(169,135,97,.65),
+    0 12px 30px rgba(20,5,16,.55) !important;
+}
+
+/* Delicate ornamental inner border */
+.royal-portrait-frame:before {
+  content: "✧ ❧ ✧";
+  position: absolute;
+  inset: 5px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  padding: 3px 7px;
+
+  color: #d9bd91;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  letter-spacing: 3px;
+
+  border: 1px solid rgba(217,189,145,.65);
+
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Keep the actual portrait clear and visible */
+.royal-portrait-inner {
+  position: relative;
+  z-index: 1;
+
+  padding: 7px !important;
+
+  background: #241321 !important;
+  border: 1px solid #a98761 !important;
+}
+
+.royal-portrait {
+  border: 1px solid #96647f !important;
+}
+
+.royal-portrait-frame:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 0 0 3px #291322,
+    0 0 0 5px #b18a68,
+    0 0 0 8px rgba(169,135,97,.55),
+    0 15px 35px rgba(20,5,16,.65) !important;
+}
+
+
+/* =====================================================
+   03. ANIMATED LITTLE VISITOR
+===================================================== */
+
+.royal-mascot {
+  position: fixed !important;
+
+  right: 12px;
+  bottom: 14px;
+
+  width: 72px;
+  height: auto;
+
+  z-index: 99999;
+
+  cursor: pointer;
+  transition: transform .25s ease;
+}
+
+.royal-mascot img {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  border: 0 !important;
+  background: transparent !important;
+
+  filter: drop-shadow(0 3px 5px rgba(20,5,16,.45));
+}
+
+.royal-mascot:hover {
+  transform: translateY(-6px) rotate(-5deg);
+}
+
+/* Hello bubble */
+.royal-mascot:after {
+  content: "hello!";
+
+  position: absolute;
+  right: 5px;
+  bottom: calc(100% + 9px);
+
+  padding: 6px 12px;
+
+  color: #f2e8e9;
+  background: #301629;
+
+  border: 1px solid #b18a68;
+  border-radius: 12px;
+
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: opacity .2s ease;
+  pointer-events: none;
+}
+
+.royal-mascot:hover:after {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media screen and (max-width: 600px) {
+  .royal-mascot {
+    width: 57px;
+    right: 8px;
+    bottom: 9px;
+  }
+}
+
+
+/* =====================================================
+   04. INDIVIDUAL CAVE IMAGE REPLACEMENTS
+   Replace each placeholder with a direct image URL.
+   Recommended image dimensions: 240 x 120 px.
+===================================================== */
+
+/* KARMA FARM — blackberry woodland */
+a[href$="558577"] > div.cave-grid > img {
+  content: url("KARMA_FARM_IMAGE_URL") !important;
+}
+
+/* NCLs MASS BREEDING — dark botanical sanctuary */
+a[href$="559272"] > div.cave-grid > img {
+  content: url("NCL_IMAGE_URL") !important;
+}
+
+/* FERT TO MUTTS PROJECT — gothic stone garden */
+a[href$="195413"] > div.cave-grid > img {
+  content: url("FERT_TO_MUTTS_IMAGE_URL") !important;
+}
+
+/* Matching thumbnail treatment */
+a[href$="558577"] > div.cave-grid > img,
+a[href$="559272"] > div.cave-grid > img,
+a[href$="195413"] > div.cave-grid > img {
+  border: 2px solid #96647f !important;
+  border-radius: 7px !important;
+  box-shadow: 0 4px 10px rgba(29,16,29,.35);
+  transition: filter .25s ease, transform .25s ease;
+}
+
+a[href$="558577"]:hover > div.cave-grid > img,
+a[href$="559272"]:hover > div.cave-grid > img,
+a[href$="195413"]:hover > div.cave-grid > img {
+  filter: brightness(1.12);
+}
+
+
+/* =====================================================
+   05. SMALL FINISHING DETAILS
+===================================================== */
+
+.royal-divider {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #96647f,
+    #a98761,
+    #96647f,
+    transparent
+  ) center / 95% 1px no-repeat;
+}
+
+.royal-list li {
+  background: rgba(117,65,95,.10);
+  border-left-color: #96647f;
+}
+
+.royal-mini-card,
+.royal-link-list a {
+  background: #dfcbd6;
+  border-left-color: #96647f;
+}
+
+.royal-mini-card:hover,
+.royal-link-list a:hover {
+  background: #d1b4c5;
+}
+
+.royal-footer {
+  background: linear-gradient(
+    130deg,
+    #1d101d,
+    #4b1c35,
+    #75415f
+  );
+  border-color: #a98761;
+}
+
+/* END DARK BOTANICAL ADDITIONS */
+
+/* =====================================================
    END — FEITICIERAA ROYAL ESTATE
 ===================================================== */
